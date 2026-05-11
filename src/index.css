@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-midnight-900 font-sans antialiased selection:bg-amber-200 selection:text-amber-900;
+    /* Prevent pull-to-refresh on mobile for a more app-like feel */
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+  
+  .glass-panel-dark {
+    @apply bg-midnight-900/80 backdrop-blur-md border border-midnight-700 shadow-md;
+  }
+}
+
+/* Base transitions */
+* {
+  @apply transition-colors duration-200;
+}
