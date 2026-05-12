@@ -19,25 +19,24 @@ const FloatingCart = () => {
         >
           <motion.div 
             whileTap={{ scale: 0.98 }}
-            onClick={() => navigate('/checkout')}
-            className="bg-midnight-900 text-white rounded-2xl p-4 flex items-center justify-between shadow-xl shadow-midnight-900/20 cursor-pointer border border-midnight-700"
+            onClick={() => navigate('/cart')}
+            className="bg-brand-primary-600 text-white rounded-[2rem] p-5 flex items-center justify-between shadow-prism cursor-pointer relative overflow-hidden group"
           >
-            <div className="flex items-center space-x-3">
-              <div className="relative">
-                <ShoppingBag className="w-6 h-6 text-amber-400" />
-                <span className="absolute -top-1 -right-2 bg-amber-500 text-white text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full">
-                  {itemCount}
-                </span>
+            <div className="absolute inset-0 bg-gradient-to-r from-brand-primary-700 to-brand-primary-600 opacity-0 group-hover:opacity-100 transition-opacity" />
+            
+            <div className="relative z-10 flex items-center space-x-4">
+              <div className="w-12 h-12 bg-white/20 rounded-2xl flex items-center justify-center">
+                <ShoppingBag className="w-6 h-6 text-white" />
               </div>
               <div className="flex flex-col">
-                <span className="text-xs font-medium text-midnight-300">Total</span>
-                <span className="font-bold">₹{totalAmount}</span>
+                <span className="text-[10px] font-black text-brand-primary-100 uppercase tracking-widest">{itemCount} {itemCount === 1 ? 'ITEM' : 'ITEMS'}</span>
+                <span className="font-display font-black text-xl leading-tight">₹{totalAmount}</span>
               </div>
             </div>
             
-            <div className="flex items-center text-amber-400 font-medium text-sm">
+            <div className="relative z-10 flex items-center text-white font-black font-display uppercase tracking-widest text-xs bg-white/10 px-4 py-2 rounded-xl border border-white/10">
               View Cart
-              <ChevronRight className="w-5 h-5 ml-1" />
+              <ChevronRight className="w-4 h-4 ml-1 stroke-[3px]" />
             </div>
           </motion.div>
         </motion.div>

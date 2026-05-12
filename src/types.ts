@@ -18,6 +18,7 @@ export interface MenuItem {
   imageUrl: string;
   isAvailable: boolean;
   popular?: boolean;
+  isVeg?: boolean;
 }
 
 export interface CartItem extends MenuItem {
@@ -38,4 +39,5 @@ export interface Order {
   estimatedWaitTime?: number; // in minutes
   priorityLane?: boolean;
   paymentMethod?: string;
+  orderType?: 'dine_in' | 'takeaway';
 }

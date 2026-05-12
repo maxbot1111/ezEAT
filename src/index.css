@@ -4,7 +4,7 @@
 
 @layer base {
   body {
-    @apply bg-white text-midnight-900 font-sans antialiased selection:bg-amber-200 selection:text-amber-900;
+    @apply bg-slate-50 text-slate-900 font-sans antialiased selection:bg-brand-primary-100 selection:text-brand-primary-900;
     /* Prevent pull-to-refresh on mobile for a more app-like feel */
     overscroll-behavior-y: none;
     -webkit-tap-highlight-color: transparent;
@@ -21,11 +21,15 @@
   }
   
   .glass-panel {
-    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-sm;
+    @apply bg-white/80 backdrop-blur-xl border border-white/40 shadow-prism;
   }
   
   .glass-panel-dark {
-    @apply bg-midnight-900/80 backdrop-blur-md border border-midnight-700 shadow-md;
+    @apply bg-brand-primary-950/90 backdrop-blur-xl border border-brand-primary-800/50 shadow-2xl;
+  }
+  
+  .squircle {
+    border-radius: 2.5rem;
   }
 }
 

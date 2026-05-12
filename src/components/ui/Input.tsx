@@ -13,13 +13,13 @@ const Input = forwardRef<HTMLInputElement, InputProps>(
     return (
       <div className="w-full">
         {label && (
-          <label className="block text-sm font-medium text-midnight-700 mb-1.5">
+          <label className="text-[10px] font-black text-slate-500 uppercase tracking-[0.2em] ml-1 mb-1.5 block">
             {label}
           </label>
         )}
         <div className="relative">
           {icon && (
-            <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-midnight-400">
+            <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
               {icon}
             </div>
           )}
@@ -27,9 +27,9 @@ const Input = forwardRef<HTMLInputElement, InputProps>(
             ref={ref}
             className={twMerge(
               clsx(
-                "block w-full h-12 rounded-xl border-midnight-200 bg-white/50 backdrop-blur-sm text-midnight-900 shadow-sm focus:border-amber-500 focus:ring-amber-500 sm:text-sm transition-colors",
+                "block w-full h-14 rounded-2xl border-none bg-slate-50 text-slate-900 shadow-sm focus:ring-2 focus:ring-brand-primary-500 sm:text-sm transition-all font-medium placeholder-slate-400",
                 icon && "pl-11",
-                error && "border-red-500 focus:border-red-500 focus:ring-red-500",
+                error && "ring-2 ring-red-500 focus:ring-red-500",
                 className
               )
             )}

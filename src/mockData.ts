@@ -60,16 +60,6 @@ export const MOCK_MENU: MenuItem[] = [
     popular: true,
   },
   {
-    id: 'm7',
-    name: 'Kadak Masala Chai',
-    description: 'Hot, strong Indian tea brewed with cardamom, ginger, and spices.',
-    price: 15,
-    category: 'Beverages',
-    imageUrl: 'https://images.unsplash.com/photo-1636920272028-c27f1ae474c3?auto=format&fit=crop&q=80&w=600&h=400',
-    isAvailable: true,
-    popular: true,
-  },
-  {
     id: 'm8',
     name: 'Veg Hakka Noodles',
     description: 'Classic street-style noodles tossed with cabbage, carrots, and soy sauce.',
@@ -77,16 +67,6 @@ export const MOCK_MENU: MenuItem[] = [
     category: 'Meals',
     imageUrl: 'https://images.unsplash.com/photo-1617622141675-d3005b9067c5?auto=format&fit=crop&q=80&w=600&h=400',
     isAvailable: true,
-  },
-  {
-    id: 'm9',
-    name: 'Paneer Tikka Roll',
-    description: 'Smoky paneer tikka wrapped in a flaky paratha with mint mayo and onions.',
-    price: 80,
-    category: 'Snacks',
-    imageUrl: 'https://images.unsplash.com/photo-1777704621927-d5d0e022c0a6?auto=format&fit=crop&q=80&w=600&h=400',
-    isAvailable: true,
-    popular: true,
   },
   {
     id: 'm10',
@@ -143,5 +123,45 @@ export const MOCK_MENU: MenuItem[] = [
     category: 'Meals',
     imageUrl: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&q=80&w=600&h=400',
     isAvailable: true,
+  },
+  {
+    id: 'm14_1778535345251',
+    name: 'Chicken Biryani',
+    description: 'A delicious new addition.',
+    price: 100,
+    category: 'Meals',
+    imageUrl: 'https://thf.bing.com/th/id/OIP.Yw0kF41mmQMimAivFgOxswHaHa?w=170&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3',
+    isAvailable: true,
+    isVeg: false
+  },
+  {
+    id: 'm16_1778535497350',
+    name: 'Chicken Fried Rice',
+    description: 'A delicious new addition.',
+    price: 90,
+    category: 'Meals',
+    imageUrl: 'https://valentinascorner.com/wp-content/uploads/2018/04/Easy-Chicken-Fried-Rice-10-of-11.jpg',
+    isAvailable: true,
+    isVeg: false
+  },
+  {
+    id: 'm16_1778536615007',
+    name: 'Tea',
+    description: 'A delicious new addition.',
+    price: 10,
+    category: 'Beverages',
+    imageUrl: 'https://www.cookwithmanali.com/wp-content/uploads/2021/05/Vegan-Masala-Chai-640x640.jpg',
+    isAvailable: true,
+    isVeg: true
+  },
+  {
+    id: 'm18_1778560722969',
+    name: 'Chicken Biryani',
+    description: 'A delicious new addition.',
+    price: 100,
+    category: 'Meals',
+    imageUrl: 'https://tse3.mm.bing.net/th/id/OIP.Yw0kF41mmQMimAivFgOxswHaHa?cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3',
+    isAvailable: true,
+    isVeg: false
   }
 ];

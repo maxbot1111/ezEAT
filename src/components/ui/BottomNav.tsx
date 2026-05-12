@@ -27,7 +27,7 @@ const BottomNav = () => {
             to={item.path}
             className={({ isActive }) =>
               `relative flex flex-col items-center p-2 rounded-xl transition-colors ${
-                isActive ? 'text-amber-500' : 'text-midnight-400 hover:text-midnight-600'
+                isActive ? 'text-zomato-500' : 'text-slate-400 hover:text-slate-600'
               }`
             }
           >
@@ -43,7 +43,7 @@ const BottomNav = () => {
                   <motion.div 
                     initial={{ scale: 0 }}
                     animate={{ scale: 1 }}
-                    className="absolute -top-1 -right-2 bg-amber-500 text-white text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full shadow-sm"
+                    className="absolute -top-1 -right-2 bg-zomato-500 text-white text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full shadow-sm"
                   >
                     {item.badge}
                   </motion.div>
@@ -52,7 +52,7 @@ const BottomNav = () => {
                 {isActive && (
                   <motion.div
                     layoutId="bottom-nav-indicator"
-                    className="absolute -bottom-2 w-1 h-1 bg-amber-500 rounded-full"
+                    className="absolute -bottom-2 w-1 h-1 bg-zomato-500 rounded-full"
                     transition={{ type: "spring", stiffness: 300, damping: 30 }}
                   />
                 )}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ezEAT</string>
+    <string name="title_activity_main">ezEAT</string>
+    <string name="package_name">com.tap2eat.app</string>
+    <string name="custom_url_scheme">com.tap2eat.app</string>
+</resources>

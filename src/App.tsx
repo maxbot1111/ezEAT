@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { MenuProvider } from './context/MenuContext';
 import { CartProvider } from './context/CartContext';
@@ -15,6 +15,7 @@ import OrderQueue from './pages/OrderQueue';
 import Profile from './pages/Profile';
 import Cart from './pages/Cart';
 import BottomNav from './components/ui/BottomNav';
+import MobileNativeHandler from './components/MobileNativeHandler';
 
 const ProtectedRoute = ({ children, allowedRoles }: { children: React.ReactNode, allowedRoles: string[] }) => {
   const { user } = useAuth();
@@ -51,6 +52,7 @@ const AppRoutes = () => {
 
   return (
     <Routes>
+      <Route path="/" element={<Navigate to="/login" replace />} />
       <Route path="/login" element={user ? <Navigate to={`/${user.role}`} /> : <Login />} />
       <Route 
         path="/student" 
@@ -117,6 +119,7 @@ function App() {
   return (
     <Router>
       <AuthProvider>
+        <MobileNativeHandler />
         <MenuProvider>
           <CartProvider>
             <OrderProvider>
